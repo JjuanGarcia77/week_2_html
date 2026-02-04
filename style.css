@@ -1,0 +1,172 @@
+:root {
+    --primary: #4f46e5;
+    --secondary: #ec4899;
+    --background: #f4f6ff;
+    --text: #1f2933;
+    --white: #ffffff;
+    --font: "Segoe UI", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font);
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-size: 1rem;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: var(--white);
+    padding: 2rem;
+    text-align: center;
+}
+
+.nav {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* BOTONES */
+.btn {
+    background: var(--primary);
+    color: var(--white);
+    border: none;
+    padding: 0.8rem 1.6rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 1.5rem;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn.secondary {
+    background: var(--secondary);
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* SECCIONES */
+.section-title {
+    text-align: center;
+    font-size: 1.8rem;
+    margin-bottom: 2rem;
+}
+
+/* PROYECTOS */
+.projects {
+    padding: 3rem 2rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.card {
+    background: var(--white);
+    padding: 2rem;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* GALERÍA */
+.gallery-section {
+    padding: 3rem 2rem;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.gallery img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* INTERACTIVO */
+.interactive {
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.hidden-text {
+    margin-top: 1.5rem;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #1e1e2f;
+    color: var(--white);
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* 📱 MÓVIL */
+@media (max-width: 600px) {
+    .nav {
+        flex-direction: column;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 📱 TABLET */
+@media (min-width: 601px) and (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

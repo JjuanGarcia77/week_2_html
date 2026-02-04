@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <h1>✨ Mi Portafolio ✨</h1>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="mascotas.html">Mascotas</a>
+            <a href="#proyectos">Proyectos</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h2 id="welcome-text">Hola, soy desarrollador web</h2>
+        <p>Me gusta crear sitios web modernos, responsivos y funcionales.</p>
+        <button id="changeTextBtn" class="btn">Cambiar mensaje</button>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="projects">
+        <h2 class="section-title">💻 Mis Proyectos</h2>
+        <div class="projects-grid">
+            <div class="card">Proyecto 1</div>
+            <div class="card">Proyecto 2</div>
+            <div class="card">Proyecto 3</div>
+        </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery-section">
+        <h2 class="section-title">📸 Galería</h2>
+        <div class="gallery">
+            <img src="./IMG/descarga (1).jpg" alt="imagen">
+            <img src="./IMG/descarga (2).jpg" alt="imagen">
+            <img src="./IMG/descarga (3).jpg" alt="imagen">
+            <img src="./IMG/descarga (4).jpg" alt="imagen">
+            <img src="./IMG/descarga (1).jpg" alt="imagen">
+            <img src="./IMG/descarga.jpg" alt="imagen">
+        </div>
+    </section>
+
+    <!-- INTERACTIVO -->
+    <section class="interactive">
+        <h2 class="section-title">🎯 Interactividad</h2>
+        <button id="toggleBtn" class="btn secondary">Mostrar mas</button>
+        <p id="toggleText" class="hidden-text">
+            Este contenido se muestra y se oculta gracias a JavaScript.
+        </p>
+    </section>
+
+    <footer class="footer">
+        <p>© 2025 - Mi Portafolio Web</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
